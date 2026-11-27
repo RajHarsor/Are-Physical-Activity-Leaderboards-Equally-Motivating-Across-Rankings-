@@ -1,0 +1,6 @@
+*.docx
+*.doc
+/ANOVA Analysis (No Figs)_files
+/linear_models_clean_files
+/Mediation Analyses_files
+.DS_Store
